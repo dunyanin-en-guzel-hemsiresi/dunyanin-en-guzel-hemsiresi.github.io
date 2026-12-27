@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#4a5d7c">
+<title>Camın ardında</title>
+<link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<canvas id="sahne" aria-hidden="true"></canvas>
+
+<main>
+  <h1 class="gizli">Yağmur</h1>
+
+  <button id="sil" class="ipucu" type="button">Camı parmağınla sil</button>
+
+  <!-- METİN: Her <section> bir ekrandır. İstediğin kadar ekle ya da çıkar;
+       kokina, ekran sayısına göre kendiliğinden büyür. Ekran başına en fazla ~45 kelime. -->
+  <div id="sayfalar" aria-live="polite">
+    <section>
+      <p>Yılbaşına girerken bu kokina eline geçtiğinde, belki ilk saniye “bunu kim akıl etti” diyeceksin.</p>
+      <p>Daha önce hiç çiçek almadığını biliyorum; ilkini benden almanı istedim.</p>
+    </section>
+    <section>
+      <p>İsim yazmıyorum, çünkü bu işin ilk adımı gürültülü olmasın, biraz kafanı karıştırsın.</p>
+    </section>
+    <section>
+      <p>Senden hoşlanmak benim için ani bir heves değil; zamanla oturan, içimde sakladıkça büyüyen bir his.</p>
+      <p>İlk başta sadece aklıma takılan bir şeydi, sonra günler geçtikçe yerini sağlamlaştırdı.</p>
+    </section>
+    <section>
+      <p>Öyle büyük laflar etmeden, göz önünde olmadan da birinin hayatında bir şeylerin değişebildiğini gördüm.</p>
+    </section>
+    <section>
+      <p>Bazen bir insanın varlığı, hiç konuşulmayan anlarda bile günün en ağır yorgunluğunu alıp götürebiliyor; seninki de tam olarak öyle bir yerden dokundu.</p>
+    </section>
+    <section>
+      <p>O yüzden senden tek bir ricam var: beni benden tanı.</p>
+      <p>Kimsenin ne dediğini, sağda solda anlatılanları, yarım yamalak cümleleri bir kez olsun dinlemeden.</p>
+    </section>
+    <section>
+      <p>Birini gerçekten anlamak için başkalarının ağzından çıkanlara değil, kendi gördüğüne ve hissettiğine bakmak gerekir.</p>
+      <p>Hakkımda duyabileceğin hiçbir şey, seninle kuracağım tek bir samimi cümlenin yerini tutmaz.</p>
+    </section>
+    <section>
+      <p>Yılbaşında herkes bir şeylerden şans bekliyor; ben o şansı biraz da senin yüzündeki o şaşkınlıkta aradım.</p>
+    </section>
+    <section>
+      <p>Belki bu satırları okurken yüzünde ufak bir tebessüm belirir, belki de içinden “gerçekten mi” diye geçirirsin.</p>
+    </section>
+    <section>
+      <p>Kim olduğumu bulmaya çalışırken yorulabilirsin, ama seni gerçekten önemseyen ve saklamaktan yorulan bir kalp var.</p>
+    </section>
+    <section>
+      <p>Yakında zaten karşında olacağım; o güne kadar bu not sende kalsın.</p>
+    </section>
+  </div>
+
+  <nav id="gezinti" aria-label="Sayfalar">
+    <button id="geri" type="button">Geri</button>
+    <button id="ileri" type="button">Devam et</button>
+  </nav>
+  <button id="ses" type="button" aria-pressed="false">Sesi aç</button>
+</main>
+<script src="sahne.js"></script>
+</body>
+</html>
